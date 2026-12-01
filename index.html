@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tool library</title>
+  <meta name="description" content="Repos, websites and tools for building websites and working with Claude Code, sortable by GitHub stars.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <h1>Tool library</h1>
+    <p class="lede" id="lede">Repos, websites and tools collected for building websites and working with Claude Code.</p>
+    <label class="search">
+      <span class="visually-hidden">Search tools</span>
+      <input id="q" type="search" placeholder="Search tools" autocomplete="off" spellcheck="false">
+    </label>
+  </header>
+
+  <div class="layout">
+    <nav class="shelf" aria-label="Categories">
+      <ul id="categories"></ul>
+    </nav>
+
+    <main>
+      <div class="controls">
+        <div class="group" role="group" aria-label="Show">
+          <button type="button" data-type="all">Everything</button>
+          <button type="button" data-type="repo">GitHub repos</button>
+          <button type="button" data-type="site">Websites</button>
+          <button type="button" data-type="new">Added this week</button>
+        </div>
+        <label class="sort">Sort by
+          <select id="sort">
+            <option value="stars">Most stars</option>
+            <option value="new">Newest added</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="count" id="count" aria-live="polite"></p>
+      <ol class="tools" id="tools"></ol>
+      <div class="empty" id="empty" hidden>
+        <p>No tools match this search.</p>
+        <button type="button" id="reset">Clear search and filters</button>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <p id="built"></p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
