@@ -1,0 +1,11 @@
+{
+  "name": "tool-library",
+  "private": true,
+  "type": "module",
+  "description": "A browsable shelf of the tools, repos and sites collected in Adir's notes.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "serve": "npx --yes serve -l 4173 ."
+  }
+}
