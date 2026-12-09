@@ -3188,6 +3188,19 @@
    "archived": false
   },
   {
+   "name": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "type": "repo",
+   "repo": "D4Vinci/Scrapling",
+   "stars": 108600,
+   "description": "Python web scraping framework (BSD-3-Clause) that covers everything from one request to a full crawl: fast HTTP fetching with browser fingerprints, stealth browser fetchers that get past Cloudflare checks, parsing that re-finds elements after a site changes, and Scrapy-like spiders, with an MCP server and agent skill so Claude Code can scrape directly; useful for pulling content, products or leads from an old or competitor site.",
+   "category": "Dev Tools, Backend & Self-hosted",
+   "section": "New finds",
+   "found": "2026-12-09",
+   "via": "Adir (manual)",
+   "archived": false
+  },
+  {
    "name": "academa-labs/manimgx",
    "url": "https://github.com/academa-labs/manimgx",
    "type": "repo",
