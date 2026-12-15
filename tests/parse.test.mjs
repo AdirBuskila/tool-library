@@ -119,16 +119,19 @@ test('cleanUrl removes affiliate and tracking tags only', () => {
 });
 
 test('index note numbers every tool across categories in one table', async () => {
-  const { indexNote } = await import('../scripts/index-note.mjs');
-  const md = indexNote({
+  const { indexNote, missingSummaries } = await import('../scripts/index-note.mjs');
+  const data = {
     generatedAt: '2026-12-15',
     categories: ['A', 'B'],
     items: [
-      { name: 'beta', url: 'https://b.dev', repo: null, stars: null, category: 'B', section: 'S' },
+      { name: 'beta', url: 'https://b.dev', repo: null, stars: null, description: 'From | note', category: 'B', section: 'S' },
       { name: 'x|y', url: 'https://github.com/o/r', repo: 'o/r', stars: 1200, category: 'A', section: 'T' },
     ],
-  });
-  assert.match(md, /\| 1 \| x\\\|y ⭐ 1,200 \| \[o\/r\]\(https:\/\/github\.com\/o\/r\) \| \[\[A\]\] \| T \|/);
-  assert.match(md, /\| 2 \| beta \| \[b\.dev\]\(https:\/\/b\.dev\) \| \[\[B\]\] \| S \|/);
+  };
+  const summaries = { 'github.com/o/r': 'Does x.' };
+  const md = indexNote(data, summaries);
+  assert.match(md, /\| 1 \| x\\\|y ⭐ 1,200 \| Does x\. \| \[o\/r\]\(https:\/\/github\.com\/o\/r\) \| \[\[A\]\] \| T \|/);
+  assert.match(md, /\| 2 \| beta \| From \\\| note \| \[b\.dev\]\(https:\/\/b\.dev\) \| \[\[B\]\] \| S \|/);
   assert.match(md, /- \[\[A\]\] \(1\)/);
+  assert.deepEqual(missingSummaries(data.items, summaries).map((i) => i.name), ['beta']);
 });
