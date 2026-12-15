@@ -117,3 +117,18 @@ test('cleanUrl removes affiliate and tracking tags only', () => {
   assert.equal(cleanUrl('https://21st.dev'), 'https://21st.dev');
   assert.equal(cleanUrl('https://github.com/shadcn-ui/ui'), 'https://github.com/shadcn-ui/ui');
 });
+
+test('index note numbers every tool across categories in one table', async () => {
+  const { indexNote } = await import('../scripts/index-note.mjs');
+  const md = indexNote({
+    generatedAt: '2026-12-15',
+    categories: ['A', 'B'],
+    items: [
+      { name: 'beta', url: 'https://b.dev', repo: null, stars: null, category: 'B', section: 'S' },
+      { name: 'x|y', url: 'https://github.com/o/r', repo: 'o/r', stars: 1200, category: 'A', section: 'T' },
+    ],
+  });
+  assert.match(md, /\| 1 \| x\\\|y ⭐ 1,200 \| \[o\/r\]\(https:\/\/github\.com\/o\/r\) \| \[\[A\]\] \| T \|/);
+  assert.match(md, /\| 2 \| beta \| \[b\.dev\]\(https:\/\/b\.dev\) \| \[\[B\]\] \| S \|/);
+  assert.match(md, /- \[\[A\]\] \(1\)/);
+});
