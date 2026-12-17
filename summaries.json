@@ -1,4 +1,12 @@
 {
+ "ainativeoperators.ai/design-hub": "Free library of 269 shipped websites and design systems with written studies, searchable by AI agents through a free MCP server when planning a page design.",
+ "huekern.com": "Local MCP server that renders a page at desktop and phone width and reports design defects to your coding agent; full rules and reference sites need a paid plan.",
+ "easykerb.com": "Website accessibility checker that marks WCAG problems on screenshots with fixes; free for 5 pages and the top 5 problems, full reports are paid.",
+ "github.com/shanraisshan/claude-code-best-practice": "Reference repo on Claude Code subagents, commands, skills, hooks, MCP servers, settings and memory, with example files to copy into a project.",
+ "github.com/saadkamal/opensky": "Desktop agent for Windows, macOS and Linux that clicks, scrolls and types across apps from voice or text, with ChatGPT, Gemini Live or offline Ollama models.",
+ "github.com/leonxlnx/cinetic": "Motion design skill for coding agents that turns a brief into a launch film, feature demo or explainer with music and editable code; needs Python and FFmpeg.",
+ "github.com/tielixir/blender-anything": "Agent skill that rebuilds a real place as a Blender scene from a phone video, listing what was measured or guessed; needs Blender 5, FFmpeg and Python.",
+ "github.com/janestreet/agent_skills": "Jane Street's agent skill collection, currently one skill: a Socratic tutor that diagnoses your level and teaches a topic through questions, review and a final assessment.",
  "github.com/googlechrome/modern-web-guidance": "Agent skills and command-line tool from the Chrome, Edge, Firefox and MDN teams that feed coding agents current browser practices and scan code for legacy patterns.",
  "github.com/ycode/ycode": "Open-source visual website builder and CMS, self-hosted with Supabase and Vercel, with an MCP server that lets AI assistants edit pages and content.",
  "github.com/pmndrs/react-three-fiber": "React renderer for Three.js, used to build interactive 3D scenes as reusable components; its major version must match your React version.",
