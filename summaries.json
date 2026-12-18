@@ -1,4 +1,10 @@
 {
+ "github.com/yishentu/claudian": "Obsidian plugin that embeds Claude Code, Codex and other coding agents in a vault, with inline note edits, skills, MCP and multiple chat tabs.",
+ "github.com/ktnyt/cclsp": "MCP server that links coding agents to Language Server Protocol servers, giving Claude Code reliable go-to-definition, find-references and rename across a codebase.",
+ "github.com/agentrail-co/agentrail": "Open-source agent readiness checker and SDKs that test how AI agents find and use a site or product, covering llms.txt, OpenAPI, OAuth and MCP; needs Node.js 22.",
+ "github.com/fastrepl/anarlog": "Open-source, local-first meeting notepad like Granola that records device audio without a bot, transcribes on the machine and stores notes in SQLite; Windows and Linux builds are beta.",
+ "github.com/n4wmachine/creator-distill": "Agent skill that turns a YouTube creator's videos into a Markdown knowledge base of their decision rules, then lets you consult it with /creator; needs yt-dlp.",
+ "github.com/qiao/openpiano": "Browser app that plays MIDI files on a 3D upright piano with automatic fingering, local video export and MCP tools for agent control.",
  "ainativeoperators.ai/design-hub": "Free library of 269 shipped websites and design systems with written studies, searchable by AI agents through a free MCP server when planning a page design.",
  "huekern.com": "Local MCP server that renders a page at desktop and phone width and reports design defects to your coding agent; full rules and reference sites need a paid plan.",
  "easykerb.com": "Website accessibility checker that marks WCAG problems on screenshots with fixes; free for 5 pages and the top 5 problems, full reports are paid.",
