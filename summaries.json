@@ -1,4 +1,6 @@
 {
+ "github.com/danteboiz420/immersive-section-skill": "Free agent skill for Claude Code, Claude and ChatGPT that turns one reference image and a rough idea into a 3D, scroll-driven website section built with code.",
+ "github.com/kilo-org/kilocode": "Open source AI coding agent for VS Code, JetBrains and the CLI that lets you pick from 500+ models at provider pricing; an alternative to Claude Code.",
  "github.com/yishentu/claudian": "Obsidian plugin that embeds Claude Code, Codex and other coding agents in a vault, with inline note edits, skills, MCP and multiple chat tabs.",
  "github.com/ktnyt/cclsp": "MCP server that links coding agents to Language Server Protocol servers, giving Claude Code reliable go-to-definition, find-references and rename across a codebase.",
  "github.com/agentrail-co/agentrail": "Open-source agent readiness checker and SDKs that test how AI agents find and use a site or product, covering llms.txt, OpenAPI, OAuth and MCP; needs Node.js 22.",
