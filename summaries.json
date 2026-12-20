@@ -1,4 +1,9 @@
 {
+  "github.com/sickn33/agentic-awesome-skills": "Large catalog of more than 3,800 agent skills for Claude Code, Codex, Cursor and Gemini CLI, with a CLI, MCP server and plugins to find and install them.",
+  "github.com/ag-ui-protocol/ag-ui": "Open MIT protocol and SDKs for streaming typed events between an AI agent and a web or mobile front end, used to build agent chat and live-progress interfaces.",
+  "github.com/bndrwe/bob": "Single small binary with no dependencies that lets an AI agent build, light and path-trace 3D scenes from a script, with self-checks and an MCP server; new and early.",
+  "github.com/tobi/qmd": "Local command-line search engine for Markdown notes, docs and transcripts, combining keyword search, vector search and re-ranking with local GGUF models, meant for agent workflows.",
+  "github.com/westpoint-io/mimik": "Local browser extension and desktop app that records clicks into step-by-step guides with annotated screenshots and optional narration, used for how-to docs; no account needed.",
  "github.com/danteboiz420/immersive-section-skill": "Free agent skill for Claude Code, Claude and ChatGPT that turns one reference image and a rough idea into a 3D, scroll-driven website section built with code.",
  "github.com/kilo-org/kilocode": "Open source AI coding agent for VS Code, JetBrains and the CLI that lets you pick from 500+ models at provider pricing; an alternative to Claude Code.",
  "github.com/yishentu/claudian": "Obsidian plugin that embeds Claude Code, Codex and other coding agents in a vault, with inline note edits, skills, MCP and multiple chat tabs.",
