@@ -1,4 +1,12 @@
 {
+  "github.com/adobe/react-spectrum": "Adobe's React libraries for accessible interfaces, including React Aria, unstyled components and hooks with keyboard, screen reader and internationalization support for building your own design system.",
+  "github.com/assistant-ui/assistant-ui": "MIT React and TypeScript library of chat components and primitives, used to add a ChatGPT-style AI chat to a web app; React only.",
+  "github.com/51bodila/multi-model-cheat-codes": "Setup guide and settings files for pairing a strong planning model with cheaper worker models in Claude Code, Codex and Antigravity, based on vendor docs; Claude setup needs a paid plan.",
+  "github.com/supermemoryai/supermemory": "MIT memory and context engine for AI tools with an API, MCP server and Claude Code plugin, used to keep facts and preferences between conversations; can run locally.",
+  "github.com/nocodehack/animation-engine": "Claude Code and Codex skill that makes animated 9:16 shorts with Python and ModernGL; needs a GPU, and an ElevenLabs account unless you supply a voice recording.",
+  "github.com/systoai-design/astra-animation": "Agent skill that teaches a coding agent to direct 3D product films with a continuous camera, music-timed motion and a frame checker; films usually use three.js or Blender.",
+  "github.com/debpalash/voicestudio": "Local desktop app for voice cloning, voice design, video dubbing, dictation, transcription and audiobooks; AGPL code, but the default voice model is non-commercial only.",
+  "github.com/postory-io/postory": "Self-hosted AGPL social media scheduler that uses your own AI keys or local models to create and schedule posts, images and short videos; publishing needs network developer apps or its cloud.",
   "github.com/sickn33/agentic-awesome-skills": "Large catalog of more than 3,800 agent skills for Claude Code, Codex, Cursor and Gemini CLI, with a CLI, MCP server and plugins to find and install them.",
   "github.com/ag-ui-protocol/ag-ui": "Open MIT protocol and SDKs for streaming typed events between an AI agent and a web or mobile front end, used to build agent chat and live-progress interfaces.",
   "github.com/bndrwe/bob": "Single small binary with no dependencies that lets an AI agent build, light and path-trace 3D scenes from a script, with self-checks and an MCP server; new and early.",
