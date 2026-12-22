@@ -1,4 +1,11 @@
 {
+  "github.com/motionsites-ai/walk-in-skill": "Agent skill and six open-source one-file sites for building pages where scrolling moves a camera through a shop, gym, hotel or other place, using your own video or generated clips.",
+  "github.com/21ar/open-ui": "Gallery of recorded UI interactions from about 500 apps and websites with DESIGN.md guides, used as animation and transition reference for designers and AI agents; no licence stated.",
+  "github.com/jimliu/baoyu-skills": "Collection of 20+ agent skills for infographics, diagrams, cover images, slide decks, image compression, translation, YouTube transcripts and web-to-Markdown; several target Chinese platforms such as WeChat.",
+  "github.com/zeemaicee/project-blueprint": "Agent skill that turns a project idea or existing codebase into planning docs, an AGENTS.md, a readiness checklist and a phased plan with security gates before coding starts.",
+  "github.com/can1357/oh-my-pi": "Terminal coding agent for Windows, macOS and Linux with built-in language server and debugger tools, 60+ model providers and support for existing CLAUDE.md and .claude project files.",
+  "github.com/prithvi-web/cinematic-city-blender": "Claude Code skill, source and guide for making cinematic Blender films entirely from code, shown with a Manhattan flyover; needs Blender 5.3+ and was tested only on macOS.",
+  "github.com/invoke-ai/invokeai": "Free image and video generation app that runs open models on your own GPU, with a layered canvas, inpainting and node workflows; model licences and VRAM needs vary.",
   "github.com/adobe/react-spectrum": "Adobe's React libraries for accessible interfaces, including React Aria, unstyled components and hooks with keyboard, screen reader and internationalization support for building your own design system.",
   "github.com/assistant-ui/assistant-ui": "MIT React and TypeScript library of chat components and primitives, used to add a ChatGPT-style AI chat to a web app; React only.",
   "github.com/51bodila/multi-model-cheat-codes": "Setup guide and settings files for pairing a strong planning model with cheaper worker models in Claude Code, Codex and Antigravity, based on vendor docs; Claude setup needs a paid plan.",
