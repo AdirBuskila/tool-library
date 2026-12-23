@@ -1,4 +1,11 @@
 {
+  "github.com/brijr/gui": "Desktop app for Windows, Mac and Linux that previews your local site and lets you click elements and have Claude Code or Codex edit the code; alpha stage.",
+  "github.com/jakubantalik/transitions.dev": "Library of copy-ready CSS transitions for common interface parts, with a CLI, an agent skill and a live tuning panel; some transitions need a Pro account.",
+  "github.com/kumarsashank/motiscope": "Claude Code plugin that analyzes a screen recording of an animation and recreates its motion as GSAP, CSS, Framer Motion or Lottie code; needs Python and ffmpeg.",
+  "github.com/vercel-labs/skills": "Command-line tool, run as npx skills, for finding, installing, updating and removing agent skills in Claude Code, Codex, Cursor and many other agents.",
+  "github.com/google/skills": "Google's official agent skills for its products, mainly Google Cloud and Gemini, plus Firebase, Google Ads, Analytics and Sign in with Google.",
+  "github.com/elie222/rakazo": "Self-hosted AI teammates that each have memory, routines, app connections and their own sandboxed computer; runs in Docker and needs your own model access.",
+  "github.com/alibaba/open-code-review": "AI code review command-line tool that reads Git diffs and leaves line-level comments, using its own model key or your coding agent through a Claude Code plugin.",
   "github.com/motionsites-ai/walk-in-skill": "Agent skill and six open-source one-file sites for building pages where scrolling moves a camera through a shop, gym, hotel or other place, using your own video or generated clips.",
   "github.com/21ar/open-ui": "Gallery of recorded UI interactions from about 500 apps and websites with DESIGN.md guides, used as animation and transition reference for designers and AI agents; no licence stated.",
   "github.com/jimliu/baoyu-skills": "Collection of 20+ agent skills for infographics, diagrams, cover images, slide decks, image compression, translation, YouTube transcripts and web-to-Markdown; several target Chinese platforms such as WeChat.",
