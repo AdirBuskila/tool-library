@@ -1,4 +1,11 @@
 {
+  "github.com/storybookjs/storybook": "Workshop for building, testing and documenting UI components in isolation, with skills and a CLI that help coding agents reuse and check existing components.",
+  "github.com/n8n-io/n8n": "Source-available workflow automation platform with a visual editor, custom code, AI agent steps and 1,500+ integrations; can be self-hosted with Docker or used in the cloud.",
+  "github.com/directus/directus": "Backend that adds REST and GraphQL APIs, an admin panel and an MCP server to any SQL database; source-available, free for small organizations with a grant key.",
+  "github.com/kalil0321/reverse-api-engineer": "Command-line tool and agent skill that captures a website's network traffic and generates a typed API client for the endpoints it uses, in ten languages.",
+  "github.com/atharvamhaske/viral-hook-launch": "Agent skill that turns one website link into a silent 7 second launch video using the site's logo, colour, fonts and screenshots, rendered with Remotion.",
+  "github.com/aminulzisan/kinetic-reel-editor": "Agent skill that edits a talking-head video into a finished reel with timed captions, text behind the speaker, 3D props and music; needs Python and FFmpeg.",
+  "github.com/zernio-dev/madison": "Self-hosted or cloud AI agent that monitors Google and Meta ad accounts, answers questions and proposes changes for approval; needs a Zernio API key and a model key.",
   "github.com/brijr/gui": "Desktop app for Windows, Mac and Linux that previews your local site and lets you click elements and have Claude Code or Codex edit the code; alpha stage.",
   "github.com/jakubantalik/transitions.dev": "Library of copy-ready CSS transitions for common interface parts, with a CLI, an agent skill and a live tuning panel; some transitions need a Pro account.",
   "github.com/kumarsashank/motiscope": "Claude Code plugin that analyzes a screen recording of an animation and recreates its motion as GSAP, CSS, Framer Motion or Lottie code; needs Python and ffmpeg.",
