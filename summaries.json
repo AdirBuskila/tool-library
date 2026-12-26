@@ -1,4 +1,12 @@
 {
+  "github.com/poyrazavsever/copy-any-ui": "Command-line tool that copies ready-made landing pages, heroes and sections into Next.js projects, or applies a theme to an existing UI kit; coding agents adapt it to other frameworks.",
+  "github.com/clauderic/dnd-kit": "Accessible drag and drop toolkit for plain JavaScript, React, Vue and other frameworks, used for sortable lists, grids and boards with mouse, touch and keyboard.",
+  "github.com/emilkowalski/sonner": "Toast notification component for React, used to show short pop-up messages such as success, error or loading states with one function call.",
+  "github.com/pingdotgg/t3code": "Desktop, web and phone app that controls coding agents such as Claude Code and Codex running on your own machine, with worktrees, diffs and remote approvals.",
+  "github.com/boraiks/illustrate": "Agent skill that turns a named machine or body organ into a single offline HTML page explaining it with an interactive cutaway drawing and sourced facts.",
+  "github.com/a2ui-project/a2ui": "Generative UI framework and protocol where AI agents stream interface descriptions as data, and web or mobile apps render them with their own native components.",
+  "github.com/aymendjmax/resol-ui-motion-sound-skill": "Agent skill that analyzes a silent UI, product or motion video and adds synthesized, frame-synced sound effects; needs Python 3.9+ and ffmpeg.",
+  "github.com/aimrdy/dotta-experiments": "Claude Code skill that builds real 3D objects rendered as crisp pixel art in the browser with Three.js; needs a WebGPU browser such as Chrome or Edge.",
   "github.com/storybookjs/storybook": "Workshop for building, testing and documenting UI components in isolation, with skills and a CLI that help coding agents reuse and check existing components.",
   "github.com/n8n-io/n8n": "Source-available workflow automation platform with a visual editor, custom code, AI agent steps and 1,500+ integrations; can be self-hosted with Docker or used in the cloud.",
   "github.com/directus/directus": "Backend that adds REST and GraphQL APIs, an admin panel and an MCP server to any SQL database; source-available, free for small organizations with a grant key.",
