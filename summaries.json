@@ -1,4 +1,12 @@
 {
+  "github.com/motionsites-ai/cinematic-scroll": "Agent skill with ten design prompts and a scroll engine for building websites whose scenes play like a film as visitors scroll; filmed scenes need a picture and video tool.",
+  "github.com/silexlabs/silex": "Free visual website builder based on GrapesJS that exports plain HTML and CSS and connects to WordPress or GraphQL content; the desktop app is alpha.",
+  "github.com/anthropics/sandbox-runtime": "Command-line sandbox and library from Anthropic that restricts file and network access for agents, MCP servers and commands without a container; research preview, Windows support is alpha.",
+  "github.com/abdelrahmanwesamgad/agentaudit": "Read-only command-line scanner that checks a cloned repo for hidden auto-run tasks, hooks, risky MCP servers, agent permissions and exposed keys before you open it.",
+  "github.com/context-dot-dev/blood-browser": "Small headless browser without Chromium for scraping and automation, with HTML, Markdown and screenshot output, Playwright and Puppeteer support and MCP; the Windows version is experimental.",
+  "github.com/lother13501350/throughline": "Claude Code skill that makes a brand or product film from one idea, with footage, coded motion, music and sound; not yet used for a real film on Windows.",
+  "github.com/aimrdy/pixel-worlds": "Claude Code skill that builds small animated floating 3D worlds, cel-shaded or pixel art, for the browser with Three.js; needs Chrome or Edge with WebGPU.",
+  "github.com/afterlight-engineering/open-maker": "Text-to-CAD app for 3D printing that uses your own coding agent or Anthropic key to design editable models and export STL, 3MF and STEP; beta.",
   "github.com/poyrazavsever/copy-any-ui": "Command-line tool that copies ready-made landing pages, heroes and sections into Next.js projects, or applies a theme to an existing UI kit; coding agents adapt it to other frameworks.",
   "github.com/clauderic/dnd-kit": "Accessible drag and drop toolkit for plain JavaScript, React, Vue and other frameworks, used for sortable lists, grids and boards with mouse, touch and keyboard.",
   "github.com/emilkowalski/sonner": "Toast notification component for React, used to show short pop-up messages such as success, error or loading states with one function call.",
