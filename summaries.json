@@ -1,4 +1,12 @@
 {
+  "github.com/addyosmani/web-quality-skills": "Agent skills that audit and improve a website's performance, Core Web Vitals, accessibility and SEO, for any framework; live Lighthouse audits need the Chrome DevTools MCP server.",
+  "github.com/greensock/gsap-skills": "Official GreenSock skills that teach coding agents to write correct GSAP animations, covering timelines, ScrollTrigger, plugins, frameworks and performance.",
+  "github.com/jakubkrehel/make-interfaces-feel-better": "Agent skill for polishing interface details such as hover and press states, hit areas, border radius, alignment, shadows, typography and animations.",
+  "github.com/arvindrk/extract-design-system": "Agent skill and CLI that extracts colors, typography, spacing, radius and shadows from a public website into design token JSON and CSS variables; uses Chromium.",
+  "github.com/imskyleen/animate-ui": "Animated drop-in primitives for Radix UI, Base UI and React Aria, used to animate shadcn/ui components in React; the components themselves may not be resold.",
+  "github.com/nicobailon/visual-explainer": "Agent skill that produces styled HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables and project recaps instead of terminal text.",
+  "github.com/andreaskruszakin/bonker": "Browser driver for AI agents and tests that runs existing Playwright tests in Chromium, WebKit and Firefox and films animations frame by frame; films need FFmpeg.",
+  "github.com/coreyhaines31/marketingskills": "Large set of marketing skills for coding agents, covering conversion, copywriting, SEO, analytics, ads, pricing, cold email and marketing plans.",
   "github.com/motionsites-ai/cinematic-scroll": "Agent skill with ten design prompts and a scroll engine for building websites whose scenes play like a film as visitors scroll; filmed scenes need a picture and video tool.",
   "github.com/silexlabs/silex": "Free visual website builder based on GrapesJS that exports plain HTML and CSS and connects to WordPress or GraphQL content; the desktop app is alpha.",
   "github.com/anthropics/sandbox-runtime": "Command-line sandbox and library from Anthropic that restricts file and network access for agents, MCP servers and commands without a container; research preview, Windows support is alpha.",
