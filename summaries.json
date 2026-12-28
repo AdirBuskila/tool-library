@@ -1,4 +1,12 @@
 {
+  "github.com/educlopez/smoothui": "Animated React components built with Tailwind CSS and Motion, installed one at a time through the SmoothUI or shadcn command line, with MCP support for coding agents.",
+  "github.com/tonyzedginidze/svgdiagram": "Renders SVG diagrams locally from JSON using 1,073 templates, through a command line, MCP server, agent skill or JavaScript SDK; AGPL tool, but its diagrams are free to use commercially.",
+  "github.com/addyosmani/agent-skills": "Set of 26 engineering skills and 10 slash commands that guide coding agents through spec, planning, building, testing, review and launch, including performance and accessibility audits.",
+  "github.com/anthropics/claude-code-action": "Official GitHub Action that runs Claude Code on pull requests and issues to review code, answer questions and make changes; needs an Anthropic API key or supported cloud provider.",
+  "github.com/yetone/alma": "Desktop and phone app that shows Claude Code, Codex and pi agents running in herdr as chats, flags which one needs you, and includes its own agent.",
+  "github.com/rahilp/second-brain-cloudflare": "Shared long-term memory for Claude, ChatGPT, Cursor and other MCP clients, self-hosted in your own Cloudflare account; personal use fits the free tier.",
+  "github.com/dokploy/dokploy": "Self-hosted platform for deploying websites, apps and databases to your own server, with automatic HTTPS, backups, preview deployments and an MCP server; an alternative to Vercel and Netlify.",
+  "github.com/bikinmotion/bloodmotion": "Command-line renderer that turns HTML, CSS, SVG and GSAP animations into video without a browser, for scripts and coding agents; needs ffmpeg, and WebGL does not work on macOS.",
   "github.com/addyosmani/web-quality-skills": "Agent skills that audit and improve a website's performance, Core Web Vitals, accessibility and SEO, for any framework; live Lighthouse audits need the Chrome DevTools MCP server.",
   "github.com/greensock/gsap-skills": "Official GreenSock skills that teach coding agents to write correct GSAP animations, covering timelines, ScrollTrigger, plugins, frameworks and performance.",
   "github.com/jakubkrehel/make-interfaces-feel-better": "Agent skill for polishing interface details such as hover and press states, hit areas, border radius, alignment, shadows, typography and animations.",
