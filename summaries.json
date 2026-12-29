@@ -1,4 +1,11 @@
 {
+  "github.com/madewithcue/cuedesign": "Set of 77 free single-file React components with rebuild prompts, installed through shadcn; client work is allowed, but a visible credit link is required.",
+  "github.com/matheusmongarde/scroll-video": "Claude Code skill that turns a video into a scroll-controlled landing page with desktop and phone versions; needs ffmpeg and Node, with documentation in Portuguese.",
+  "github.com/meowsora/bloub": "Library of animated avatars for AI agents that show listening, thinking and speaking states, for React, Vue, Svelte, Solid and plain JavaScript; needs WebGL 2.",
+  "github.com/thysrael/horizon": "AI news radar that collects feeds, Reddit, Hacker News, X and GitHub, scores items by custom rules and delivers daily briefings by email or web page.",
+  "github.com/every-app/openhawk": "Self-hosted analytics with session replay, error tracking and SQL dashboards, compatible with PostHog SDKs; runs on Cloudflare and needs the paid Workers plan.",
+  "github.com/facebookresearch/stem-fission": "Meta's music separation model and command-line tool that splits songs into vocals, drums, bass and other stems locally; a GPU is strongly recommended.",
+  "github.com/goemon-labs/pixel-grove": "Catalog of 40,000 animated pixel art sprites drawn in JavaScript, exportable as code, SVG, PNG or GIF for sites and games; CC0 licence.",
   "github.com/wheresryan22/anatomy": "Agent skill that explains technical ideas or machines by building interactive isometric illustrations in SVG, WebGL and 3D, for web pages; no API keys needed.",
   "github.com/davidhdev/canvas-ui": "Library of 38 WebGL and WebGPU effects that run over live HTML or on their own, for React, Vue, Svelte and vanilla sites; Commons Clause limits resale.",
   "github.com/gkurt/tegaki": "Handwriting animation library that draws text stroke by stroke from a font, for major web frameworks, web components or as animated SVG from the command line.",
