@@ -1,4 +1,12 @@
 {
+  "github.com/anomalyco/bleed": "Free browser design tool with layout, photo editing, shaders and code export on one canvas; Claude Code and other agents can edit files over MCP, no account needed.",
+  "github.com/rdev/liquid-glass-react": "React component that adds Apple's Liquid Glass refraction effect to cards and buttons; Safari and Firefox support it only partly, and it was last updated in June 2025.",
+  "github.com/aaaaq-as/unmold": "Agent skill that takes the visual style from a reference design and stops the AI from reusing earlier layouts, for making varied pieces in the same taste.",
+  "github.com/hhakobian/claudus": "Desktop editor for Claude Code on Windows, Mac and Linux that shows each step, reviews changes and runs several agents at once; early version, unsigned Windows installer.",
+  "github.com/opendatalab/mineru": "Converts PDFs, scans, Office files, e-books and web documents into Markdown or JSON for AI use, with OCR, tables and formulas; online services must credit it.",
+  "github.com/boracomet/goatbase": "Self-hosted Supabase clone in one Go program with the same API and client libraries, on PostgreSQL or SQLite; some features need PostgreSQL, and it is very new.",
+  "github.com/shinyobjectz/raea": "Render engine that lets AI agents make videos, ads, motion graphics, 3D scenes and games from TypeScript on your own graphics card; licence forbids competing products.",
+  "github.com/openbmb/voxcpm": "Local text-to-speech model for 30 languages including Hebrew, with voice design from a description and voice cloning; version 2 needs about 8 GB of graphics memory.",
   "github.com/madewithcue/cuedesign": "Set of 77 free single-file React components with rebuild prompts, installed through shadcn; client work is allowed, but a visible credit link is required.",
   "github.com/matheusmongarde/scroll-video": "Claude Code skill that turns a video into a scroll-controlled landing page with desktop and phone versions; needs ffmpeg and Node, with documentation in Portuguese.",
   "github.com/meowsora/bloub": "Library of animated avatars for AI agents that show listening, thinking and speaking states, for React, Vue, Svelte, Solid and plain JavaScript; needs WebGL 2.",
