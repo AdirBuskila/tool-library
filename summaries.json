@@ -1,4 +1,12 @@
 {
+  "github.com/paper-design/shaders": "Animated canvas shaders such as mesh gradients and dot patterns, installed from npm for React or plain JavaScript, used as website backgrounds and textures; updates can break it, so pin the version.",
+  "github.com/lucide-icons/lucide": "Open-source library of over 2,000 consistent SVG icons with packages for React, Vue, Svelte, Solid, Preact and plain JavaScript, used for interface icons on sites and apps.",
+  "github.com/rileycx/better-microcopy": "Agent skill that writes shorter, clearer button labels, dialogs and error messages, and checks the code behind each action so the text matches what happens.",
+  "github.com/mys1erious/ux-playbook": "Agent skill with interface rules for building or fixing product screens, such as booking and app pages, so they have fewer boxes, clearer actions and faster flows.",
+  "github.com/yasirnoori/unslop-dashboard": "Claude skill that restyles an AI-made dashboard or admin panel by fixing spacing, colour, icons, type and charts while keeping its data; not for marketing pages.",
+  "github.com/nvidia/skillevaluator": "Python command line tool that checks agent skills for quality, security and overlap, and can test whether a skill helps; live tests need a model key and Docker by default.",
+  "github.com/ogentoai/bloodstat": "Self-hosted PostHog alternative in one small program, with page views, session replays, click maps, flags and SQL; Linux and Apple silicon Mac only, very new and not security reviewed.",
+  "github.com/hyp3rclaw/crayon-humans": "Local browser editor for making 3D human characters with over 2,000 animations, exported for Three.js, Blender, Unity, Unreal or Godot; exported characters need CC BY 4.0 credit.",
   "github.com/anomalyco/bleed": "Free browser design tool with layout, photo editing, shaders and code export on one canvas; Claude Code and other agents can edit files over MCP, no account needed.",
   "github.com/rdev/liquid-glass-react": "React component that adds Apple's Liquid Glass refraction effect to cards and buttons; Safari and Firefox support it only partly, and it was last updated in June 2025.",
   "github.com/aaaaq-as/unmold": "Agent skill that takes the visual style from a reference design and stops the AI from reusing earlier layouts, for making varied pieces in the same taste.",
