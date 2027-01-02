@@ -1,4 +1,12 @@
 {
+  "github.com/gosom/google-maps-scraper": "Free Google Maps scraper that exports business names, phones, websites, ratings and optional emails to CSV or JSON, used for lead lists; its AI agent setup needs WSL on Windows.",
+  "github.com/aminforou/mcp-gsc": "MCP server that lets Claude read Google Search Console data such as queries, clicks, indexing status and AI search traffic; needs your own Google API credentials.",
+  "github.com/jdevalk/specification.website": "Sourced, platform-neutral checklist of website requirements for HTML, SEO, accessibility, security, performance and privacy, with an MCP server and JSON and CSV exports, used to check a finished site.",
+  "github.com/phialsbasement/librecrawl": "Free self-hosted website crawler for SEO audits that reports page titles, headings, links and issues and exports to CSV or Excel; needs Python 3.11 or Docker.",
+  "github.com/justinbeckwith/linkinator": "Command line tool and Node library that crawls a live site, local HTML or markdown files and reports broken links, used before launch or in automated checks.",
+  "github.com/juliobsz/skills": "Two agent skills: /awwwards designs, builds and browser-checks a full website from a one-line brief, and /jury scores any site; full runs use many tokens.",
+  "github.com/insane0777/awwwards-mcp": "MCP server that searches Awwwards and measures the layout, colours, fonts and motion of any URL, used for design references; browser features need a separate Playwright install.",
+  "github.com/avijit07x/animateicons": "Library of 1,500 free animated icons for React, Vue, Angular and plain JavaScript that play on hover or on command, used for buttons and feature lists.",
   "github.com/paper-design/shaders": "Animated canvas shaders such as mesh gradients and dot patterns, installed from npm for React or plain JavaScript, used as website backgrounds and textures; updates can break it, so pin the version.",
   "github.com/lucide-icons/lucide": "Open-source library of over 2,000 consistent SVG icons with packages for React, Vue, Svelte, Solid, Preact and plain JavaScript, used for interface icons on sites and apps.",
   "github.com/rileycx/better-microcopy": "Agent skill that writes shorter, clearer button labels, dialogs and error messages, and checks the code behind each action so the text matches what happens.",
